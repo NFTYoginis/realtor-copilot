@@ -2,6 +2,8 @@
 
 **A free AI assistant for real estate agents. Writes listings, ranks buyer fit, and builds defensible price bands — tuned to your local market in about 20 minutes.**
 
+> **v2 has shipped.** This is v1. v2 adds two more jobs (showing notes from dictation + local-services lookup), a welcome menu, sharpened buyer-fit reasoning, and a fourth case study (Lisbon). Migration is clean — your v1 region files drop into v2 unchanged. **→ [github.com/NFTYoginis/realtor-copilot-v2](https://github.com/NFTYoginis/realtor-copilot-v2)**
+
 ---
 
 ## What it does
